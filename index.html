@@ -1,82 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>User Pannel | CodeByGaurav</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <title>Calculator | CodeByGaurav</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="panel">
+    <div class="calculator">
 
-        <!-- Header -->
-        <div class="header">
-            <h1>User Panel</h1>
-            <button class="toggle-btn" id="toggleBtn">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-        </div>
+        <div class="display">0</div>
 
-        <!-- Search -->
-        <div class="search-box">
-            <i class="fa-solid fa-magnifying-glass"></i>
-            <input type="text" placeholder="Search">
-        </div>
+        <!-- Buttons -->
+         <div class="buttons">
+            <button class="btn function" id="clear">AC</button>
+            <button class="btn function" id="del">DEL</button>
+            <button class="btn operator">%</button>
+            <button class="btn operator">/</button>
 
-        <!-- Menu -->
-        <nav class="menu">
+            <button class="btn number">7</button>
+            <button class="btn number">8</button>
+            <button class="btn number">9</button>
+            <button class="btn operator">*</button>
 
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-house"></i>
-                <span>Dashboard</span>
-            </a>
+            <button class="btn number">4</button>
+            <button class="btn number">5</button>
+            <button class="btn number">6</button>
+            <button class="btn operator">-</button>
 
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-user"></i>
-                <span>My Profile</span>
-            </a>
+            <button class="btn number">1</button>
+            <button class="btn number">2</button>
+            <button class="btn number">3</button>
+            <button class="btn operator">+</button>
 
-            <div class="divider"></div>
-
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-folder"></i>
-                <span>Projects</span>
-            </a>
-
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-chart-line"></i>
-                <span>Analytics</span>
-            </a>
-
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-message"></i>
-                <span>Message</span>
-            </a>
-
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-bell"></i>
-                <span>Notifications</span>
-            </a>
-
-            <div class="divider"></div>
-
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-gear"></i>
-                <span>Settings</span>
-            </a>
-
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-right-from-bracket"></i>
-                <span>Logout</span>
-            </a>
-
-        </nav>
+            <button class="btn number zero">0</button>
+            <button class="btn decimal">.</button>
+            <button class="btn equal">=</button>
+            
+         </div>
 
     </div>
 </body>
 <script src="script.js"></script>
-
 </html>
